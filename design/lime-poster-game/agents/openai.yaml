@@ -1,0 +1,4 @@
+interface:
+  display_name: "荧光莱姆海报游戏风 · Lime Poster Game"
+  short_description: "以奶油纸面/近黑紫双主题、荧光莱姆与橙红撞色、Anton 窄体大字和硬阴影按钮设计或评审每日投票/竞猜/榜单类游戏页（含 lastcountry 逆向预设）"
+  default_prompt: "用 $lime-poster-game 设计、实现或评审页面：先定游戏循环、唯一主 CTA 与橙红数字，再按 Token 与骨架落地并核验双主题、多视口与减少动态效果。"
